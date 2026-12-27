@@ -1,27 +1,118 @@
-# 💫 About Me:
-🔭 I’m currently working on: Full-stack development projects using MERN stack and Flutter applications. 💻📱<br><br>🤝 I’m looking to collaborate on: Exciting projects in the fields of AR & VR and Blockchain. Open to contributing and learning together! 🌟<br><br>📚 I’m currently learning: AR & VR development using frameworks like Unity, and diving into the world of Blockchain to understand smart contracts and decentralized applications. 🌐💡<br><br>💬 Ask me about: Anything related to MERN stack, Flutter, or my journey into exploring AR & VR and Blockchain technologies! Happy to share my knowledge and experiences. 🗣️💬💡<br><br>⚡ Fun fact: I enjoy blending reality with virtual experiences not just in coding but also in my outdoor adventures! 🏔️🕶️🌳 In my free time, I love playing VR games and exploring the metaverse! 🎮🌌<br>
+<p>
+  <a href="https://www.dkthecoder.online">
+    <picture>
+      <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/header-small-still.webp">
+      <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/header-small.webp">
+      <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/header-still.webp">
+      <img src="assets/header.webp" width="100%" alt="Dhamodhara Kannan. I build what sits behind the search box. Full-stack software engineer: search, event processing and AI tools. In the animation, a search with 2,000,000 values is refused at a limit of 4,096, then cut into chunks and answered.">
+    </picture>
+  </a>
+</p>
 
+<p>
+  <a href="https://www.dkthecoder.online"><img height="28" alt="Portfolio" src="https://img.shields.io/badge/Portfolio-5fe0b0?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggNDggNDgiIGZpbGw9IiMxNTFiMmYiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEgM2gxMmExMyAxMyAwIDAgMSAwIDI2SDFWMTJoNnYxMWg2YTcgNyAwIDAgMCAwLTE0SDF6TTI0IDNoNnYxMGwxNiAxNmgtOUwyNCAxNnoiLz48cGF0aCBkPSJNMjQgMTYgMzcgM2g5TDMwIDE5djEwaC02eiIvPjwvc3ZnPg%3D%3D"></a>
+  <a href="https://www.linkedin.com/in/dhamodharakannan"><img height="28" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1f5145?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjgiIHI9IjQuNSIvPjxwYXRoIGQ9Ik0zLjUgMjFjMS00LjUwMCA0LjQwMC02LjUwMCA4LjUwMC02LjUwMHM3LjUwMCAyIDguNTAwIDYuNTAwIi8%2BPC9zdmc%2B"></a>
+  <a href="https://www.youtube.com/@dkwebdev2216"><img height="28" alt="YouTube" src="https://img.shields.io/badge/YouTube-1f5145?style=flat-square&logo=youtube&logoColor=white"></a>
+  <a href="https://www.instagram.com/dk_the_unique"><img height="28" alt="Instagram" src="https://img.shields.io/badge/Instagram-1f5145?style=flat-square&logo=instagram&logoColor=white"></a>
+  <a href="https://www.dkthecoder.online/contact"><img height="28" alt="Send me a message" src="https://img.shields.io/badge/Send%20me%20a%20message-1f5145?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cmVjdCB4PSIyIiB5PSI1IiB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIHJ4PSIyIi8%2BPHBhdGggZD0ibTMgNyA5IDYuNTAwTDIxIDciLz48L3N2Zz4%3D"></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dk_the_unique) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dhamodharakannan) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@dkwebdev2216) [![Portfolio](https://img.shields.io/badge/Portfolio-%23FF0000)](https://dk-web-dev.netlify.app/)
+I'm DK, a full-stack software engineer in Chennai, building products since 2023. Most of my work is in the back end, with React screens on top and AI tools for other engineers.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat&logo=chakraui&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![UNITY](https://img.shields.io/badge/Unity-%2320232a.svg?style=flat&logo=unity&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=flat&logo=spring&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=flat&logo=adobephotoshop&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=flat&logo=Adobe%20XD&logoColor=#FF61F6) ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=flat&logo=adobeillustrator&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=flat&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=dkdhamo&theme=radical&hide_border=false&include_all_commits=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=dkdhamo&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=dkdhamo&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+🔭 Working on a document review product at TransPerfect<br>
+🤖 Exploring AI agents, MCP servers and retrieval (RAG)<br>
+💬 Ask me about Kafka, Elasticsearch, Akka.NET Streams and React<br>
+⚡ Fun fact: on [my portfolio](https://www.dkthecoder.online), you are the request. Type a question and follow it through 3D scenes
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=dkdhamo&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Tech stack
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p>
+  <img height="26" alt="Back end" src="https://img.shields.io/badge/Back%20end-a3b8ff?style=flat-square">
+  <img height="26" alt="C#" src="https://img.shields.io/badge/C%23-2a3f94?style=flat-square&logo=dotnet&logoColor=white">
+  <img height="26" alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-2a3f94?style=flat-square&logo=dotnet&logoColor=white">
+  <img height="26" alt="Node.js" src="https://img.shields.io/badge/Node.js-2a3f94?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img height="26" alt="Python" src="https://img.shields.io/badge/Python-2a3f94?style=flat-square&logo=python&logoColor=white"><br>
+  <img height="26" alt="Events and search" src="https://img.shields.io/badge/Events%20and%20search-dcb2ea?style=flat-square">
+  <img height="26" alt="Kafka" src="https://img.shields.io/badge/Kafka-612f74?style=flat-square&logo=apachekafka&logoColor=white">
+  <img height="26" alt="Akka.NET Streams" src="https://img.shields.io/badge/Akka.NET%20Streams-612f74?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNMiA2aDIwTTIgMTJoMjBNMiAxOGgyMCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik04IDRhMiAyIDAgMSAwIDAgNCAyIDIgMCAwIDAgMC00ek0xNiAxMGEyIDIgMCAxIDAgMCA0IDIgMiAwIDAgMCAwLTR6TTEwIDE2YTIgMiAwIDEgMCAwIDQgMiAyIDAgMCAwIDAtNHoiLz48L3N2Zz4%3D">
+  <img height="26" alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-612f74?style=flat-square&logo=elasticsearch&logoColor=white"><br>
+  <img height="26" alt="Data" src="https://img.shields.io/badge/Data-9bdbe6?style=flat-square">
+  <img height="26" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-175a69?style=flat-square&logo=mongodb&logoColor=white">
+  <img height="26" alt="Redis" src="https://img.shields.io/badge/Redis-175a69?style=flat-square&logo=redis&logoColor=white">
+  <img height="26" alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-175a69?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNCA1YzAtNCAxNi00IDE2IDBzLTE2IDQtMTYgMHYxNGMwIDQgMTYgNCAxNiAwVjVNNCAxMmMwIDQgMTYgNCAxNiAwIi8%2BPC9zdmc%2B"><br>
+  <img height="26" alt="Front end" src="https://img.shields.io/badge/Front%20end-bfe0aa?style=flat-square">
+  <img height="26" alt="React" src="https://img.shields.io/badge/React-3f6432?style=flat-square&logo=react&logoColor=white">
+  <img height="26" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3f6432?style=flat-square&logo=typescript&logoColor=white">
+  <img height="26" alt="Material UI" src="https://img.shields.io/badge/Material%20UI-3f6432?style=flat-square&logo=mui&logoColor=white">
+  <img height="26" alt="React Query" src="https://img.shields.io/badge/React%20Query-3f6432?style=flat-square&logo=reactquery&logoColor=white"><br>
+  <img height="26" alt="Platform" src="https://img.shields.io/badge/Platform-b7d0e6?style=flat-square">
+  <img height="26" alt="Docker" src="https://img.shields.io/badge/Docker-33506b?style=flat-square&logo=docker&logoColor=white">
+  <img height="26" alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-33506b?style=flat-square&logo=kubernetes&logoColor=white">
+  <img height="26" alt="Azure DevOps" src="https://img.shields.io/badge/Azure%20DevOps-33506b?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48Y2lyY2xlIGN4PSI2IiBjeT0iNSIgcj0iMyIvPjxjaXJjbGUgY3g9IjYiIGN5PSIxOSIgcj0iMyIvPjxjaXJjbGUgY3g9IjE4IiBjeT0iOSIgcj0iMyIvPjxwYXRoIGQ9Ik02IDh2OE0xOCAxMmMwIDQtNiAzLTExIDUiLz48L3N2Zz4%3D">
+  <img height="26" alt="Grafana" src="https://img.shields.io/badge/Grafana-33506b?style=flat-square&logo=grafana&logoColor=white"><br>
+  <img height="26" alt="Testing" src="https://img.shields.io/badge/Testing-e2cfbd?style=flat-square">
+  <img height="26" alt="k6" src="https://img.shields.io/badge/k6-68503f?style=flat-square&logo=k6&logoColor=white">
+  <img height="26" alt="Jest" src="https://img.shields.io/badge/Jest-68503f?style=flat-square&logo=jest&logoColor=white">
+  <img height="26" alt="Playwright" src="https://img.shields.io/badge/Playwright-68503f?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPHBhdGggZD0iTTIgOWgyMCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Im0xMCAxMiA1IDIuNS01IDIuNXoiLz48L3N2Zz4%3D"><br>
+  <img height="26" alt="AI" src="https://img.shields.io/badge/AI-f0b3c9?style=flat-square">
+  <img height="26" alt="Model Context Protocol" src="https://img.shields.io/badge/Model%20Context%20Protocol-77304f?style=flat-square&logo=modelcontextprotocol&logoColor=white">
+  <img height="26" alt="LangGraph" src="https://img.shields.io/badge/LangGraph-77304f?style=flat-square&logo=langgraph&logoColor=white">
+  <img height="26" alt="Pinecone" src="https://img.shields.io/badge/Pinecone-77304f?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj48cGF0aCBkPSJNNCA0djE2aDE2TTQgMjAgMTggNk0xMiA2aDZ2NiIvPjwvc3ZnPg%3D%3D">
+  <img height="26" alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-77304f?style=flat-square&logo=claude&logoColor=white">
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=dkdhamo&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Selected work
 
----
-[![](https://visitcount.itsvg.in/api?id=dkdhamo&icon=0&color=0)](https://visitcount.itsvg.in)
+Most of my code is in private company repositories, so these links open case studies on my site.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br clear="left">
+
+<a href="https://www.dkthecoder.online/portfolio/document-search-and-event-workers"><img src="assets/document-search.webp" width="320" align="left" alt="Case study: document search and event workers"></a>
+
+### [Document search and event workers](https://www.dkthecoder.online/portfolio/document-search-and-event-workers)
+
+The numbers at the top of this page are real: a search that stopped at 4,096 values now takes about 2 million. I also led the move of the Kafka workers to Akka.NET Streams, so they can pause, resume and set aside events that keep failing. Built at TransPerfect.
+
+<br clear="left">
+
+<a href="https://www.dkthecoder.online/portfolio/load-test-analysis-agent"><img src="assets/load-test-agent.webp" width="320" align="left" alt="Case study: load test analysis agent"></a>
+
+### [Load test analysis agent](https://www.dkthecoder.online/portfolio/load-test-analysis-agent)
+
+A read-only AI agent that investigates failed nightly load tests. It reads the results, metrics and logs through an MCP server I wrote, then reports the likely cause and the evidence for it. Built at TransPerfect.
+
+<br clear="left">
+
+<a href="https://www.dkthecoder.online/portfolio/online-exam-platform"><img src="assets/exam-platform.webp" width="320" align="left" alt="Case study: online exam platform"></a>
+
+### [Online exam platform](https://www.dkthecoder.online/portfolio/online-exam-platform)
+
+A supervised exam platform for hiring. It held 2,000 people at once in a live exam, and 4,000 simulated users in a load test. Built at Codingmart Technologies.
+
+<br clear="left">
+
+<a href="https://www.dkthecoder.online/portfolio/rag-knowledge-assistant"><img src="assets/knowledge-assistant.webp" width="320" align="left" alt="Case study: AI-powered knowledge assistant"></a>
+
+### [Knowledge assistant](https://www.dkthecoder.online/portfolio/rag-knowledge-assistant)
+
+A chat assistant that answers questions from more than 1,200 technical documents and shows the source of each answer. An academic and personal project.
+
+<br clear="left">
+
+## Stats
+
+<p>
+  <a href="https://www.dkthecoder.online/about"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/stats-work-still.svg"><img src="assets/stats-work.svg" width="420" alt="Work in numbers: more than 80 MB of searchable text per document, more than 30 shared components in 3 apps, and about 400 ms to search 1,200 documents."></picture></a>
+  <a href="https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fwww.dkthecoder.online%2F"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/stats-lighthouse-still.svg"><img src="assets/stats-lighthouse.svg" width="420" alt="My portfolio on Lighthouse: 100 for performance, accessibility, best practices and SEO, on mobile and desktop, 27 December 2026."></picture></a>
+</p>
+
+Click the rings to run the Lighthouse test yourself.
+
+<p>
+  <picture>
+    <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/quotes-small-still.svg">
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/quotes-small.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/dkdhamo/dkdhamo/main/assets/quotes-still.svg">
+    <img src="assets/quotes.svg" width="100%" alt="Quotes, one at a time. “Simplicity is prerequisite for reliability.” Edsger W. Dijkstra. “Everything fails, all the time.” Werner Vogels. “Errors should never pass silently.” Tim Peters, The Zen of Python. “Make it work, make it right, make it fast.” Kent Beck. “Talk is cheap. Show me the code.” Linus Torvalds.">
+  </picture>
+</p>
